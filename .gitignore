@@ -1,0 +1,36 @@
+# 忽略IDE配置目录
+.idea/
+
+# 忽略Jupyter检查点
+.ipynb_checkpoints/
+
+# 忽略Python缓存目录
+__pycache__/
+
+# 忽略指定文件
+FeatureStudy.py
+FilterPatient.py
+MLP_train.py
+actual_labels.pkl
+baseline/
+baseline_preprocess.py
+baseline_train.py
+caseStudy.py
+convert_data.py
+data/caseStudy/
+diagnosisAnalysis.png
+discretizer_log.txt
+environment.yml
+gram/
+last_epoch_data.h5
+markdown/
+npz.py
+patient_id.npy
+ph_ts0.8.input_str-previous.start_time-zero.normalizer
+ph_ts1.0.input_str-previous.start_time-zero.normalizer
+preds.npy
+read_pkl.py
+run_preprocess.py
+test.py
+train_test.py
+\345\267\245\344\275\234\346\226\207\346\241\243/
